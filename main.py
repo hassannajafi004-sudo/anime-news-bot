@@ -5,8 +5,8 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # توکن ربات (از BotFather)
 BOT_TOKEN = os.environ.get("9167379120:AAE3Vmfn8iYemQ65R0hMyMxPmmGw0UEkdFI", "9167379120:AAE3Vmfn8iYemQ65R0hMyMxPmmGw0UEkdFI")
-
 BOT_TOKEN = os.environ.get("9167379120:AAE3Vmfn8iYemQ65R0hMyMxPmmGw0UEkdFI", "")
+CHANNEL_ID = os.environ.get("@AVANewsX", "")
 CHANNEL_ID = os.environ.get("@AVANewsX", "")
 
 def get_anime_news():
